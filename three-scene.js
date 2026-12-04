@@ -206,8 +206,7 @@
     scene.add(cloudCoreGroup);
 
     function updateCorePosition() {
-      const isDesktop = window.innerWidth > 992;
-      cloudCoreGroup.position.x = isDesktop ? -70 : 0;
+      cloudCoreGroup.position.x = 0;
     }
     updateCorePosition();
 
