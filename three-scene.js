@@ -38,7 +38,7 @@
     });
     renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
     renderer.setSize(window.innerWidth, window.innerHeight);
-    renderer.setClearColor(0x080d18, 0); // Transparent to show dark background
+    renderer.setClearColor(0x181a1f, 0); // Transparent to show dark grey background
 
     const scene = new THREE.Scene();
     const camera = new THREE.PerspectiveCamera(65, window.innerWidth / window.innerHeight, 1, 2000);
@@ -51,9 +51,9 @@
     const colors = new Float32Array(particleCount * 3);
     const velocities = [];
 
-    const color1 = new THREE.Color(0xe2e8f0); // Platinum / Silver
-    const color2 = new THREE.Color(0x94a3b8); // Slate / Titanium Grey
-    const color3 = new THREE.Color(0xffffff); // Starlight White
+    const color1 = new THREE.Color(0xd4d4d8); // Brushed Silver
+    const color2 = new THREE.Color(0xa1a1aa); // Neutral Titanium Grey
+    const color3 = new THREE.Color(0xf4f4f5); // Starlight Silver White
 
     const spreadX = 1400;
     const spreadY = 1200;
@@ -214,7 +214,7 @@
     // 1. Hologram Central Icosahedron (Cloud Core Node)
     const icosaGeo = new THREE.IcosahedronGeometry(36, 1);
     const icosaMat = new THREE.MeshBasicMaterial({
-      color: 0xe2e8f0,
+      color: 0xd4d4d8,
       wireframe: true,
       transparent: true,
       opacity: 0.7
@@ -225,7 +225,7 @@
     // 2. Inner Glowing Octahedron
     const octGeo = new THREE.OctahedronGeometry(22, 0);
     const octMat = new THREE.MeshBasicMaterial({
-      color: 0x94a3b8,
+      color: 0xa1a1aa,
       wireframe: true,
       transparent: true,
       opacity: 0.85
@@ -236,7 +236,7 @@
     // 3. Holographic Orbital Rings
     const ring1Geo = new THREE.TorusGeometry(52, 1.2, 8, 48);
     const ring1Mat = new THREE.MeshBasicMaterial({
-      color: 0xcbd5e1,
+      color: 0xe4e4e7,
       transparent: true,
       opacity: 0.45
     });
@@ -246,7 +246,7 @@
 
     const ring2Geo = new THREE.TorusGeometry(62, 0.8, 8, 48);
     const ring2Mat = new THREE.MeshBasicMaterial({
-      color: 0x64748b,
+      color: 0x71717a,
       transparent: true,
       opacity: 0.35
     });
@@ -261,7 +261,7 @@
     for (let i = 0; i < satCount; i++) {
       const satGeo = new THREE.SphereGeometry(3.5, 8, 8);
       const satMat = new THREE.MeshBasicMaterial({
-        color: i % 2 === 0 ? 0xffffff : 0x94a3b8,
+        color: i % 2 === 0 ? 0xf4f4f5 : 0xa1a1aa,
         wireframe: false
       });
       const sat = new THREE.Mesh(satGeo, satMat);

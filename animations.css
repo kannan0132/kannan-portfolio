@@ -8,11 +8,11 @@
   top: 0;
   left: 0;
   height: 3px;
-  background: linear-gradient(90deg, #64748b, #94a3b8, #cbd5e1, #ffffff);
+  background: linear-gradient(90deg, #71717a, #a1a1aa, #d4d4d8, #f4f4f5);
   z-index: 99999;
   width: 0%;
   transition: width 0.1s cubic-bezier(0.22, 1, 0.36, 1);
-  box-shadow: 0 0 10px rgba(226, 232, 240, 0.8), 0 0 20px rgba(148, 163, 184, 0.5);
+  box-shadow: 0 0 10px rgba(212, 212, 216, 0.8), 0 0 20px rgba(161, 161, 170, 0.5);
 }
 
 /* Mouse Glow Spotlight */
@@ -21,7 +21,7 @@
   width: 480px;
   height: 480px;
   border-radius: 50%;
-  background: radial-gradient(circle, rgba(226, 232, 240, 0.07) 0%, rgba(148, 163, 184, 0.03) 35%, transparent 70%);
+  background: radial-gradient(circle, rgba(212, 212, 216, 0.08) 0%, rgba(161, 161, 170, 0.03) 35%, transparent 70%);
   pointer-events: none;
   z-index: 1;
   transform: translate(-50%, -50%);
@@ -33,7 +33,7 @@
 .page-loader {
   position: fixed;
   inset: 0;
-  background: #111317;
+  background: #181a1f;
   z-index: 100000;
   display: flex;
   flex-direction: column;
@@ -107,13 +107,13 @@
 
 /* Hero Heading 3D Shimmer Gradient */
 .hero h1 {
-  background: linear-gradient(135deg, #ffffff 0%, #cbd5e1 30%, #94a3b8 55%, #e2e8f0 80%, #ffffff 100%);
+  background: linear-gradient(135deg, #ffffff 0%, #d4d4d8 30%, #a1a1aa 55%, #e4e4e7 80%, #ffffff 100%);
   background-size: 250% auto;
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
   animation: textShine 8s linear infinite;
-  text-shadow: 0 0 45px rgba(226, 232, 240, 0.2);
+  text-shadow: 0 0 45px rgba(212, 212, 216, 0.22);
 }
 
 @keyframes textShine {
@@ -261,11 +261,11 @@
   100% { transform: scale(2.6); opacity: 0; }
 }
 
-/* Animated Button Holographic Shine */
+/* Animated Button Holographic Shine (Yellow Buttons Only) */
 .button-primary {
   position: relative;
   overflow: hidden;
-  box-shadow: 0 4px 20px rgba(226, 232, 240, 0.25);
+  box-shadow: 0 4px 20px rgba(250, 204, 21, 0.28);
   transition: all 0.3s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
@@ -276,7 +276,7 @@
   left: -60%;
   width: 40%;
   height: 200%;
-  background: linear-gradient(to right, transparent, rgba(255, 255, 255, 0.5), transparent);
+  background: linear-gradient(to right, transparent, rgba(255, 255, 255, 0.55), transparent);
   transform: skewX(-25deg);
   transition: left 0.75s ease;
 }
@@ -286,23 +286,25 @@
 }
 
 .button-primary:hover {
+  background: var(--btn-yellow-hover);
   transform: translateY(-4px) scale(1.02);
-  box-shadow: 0 10px 30px rgba(226, 232, 240, 0.45);
+  box-shadow: 0 10px 30px rgba(250, 204, 21, 0.45);
 }
 
 .button-ghost {
   position: relative;
   overflow: hidden;
   transition: all 0.3s cubic-bezier(0.22, 1, 0.36, 1);
-  background: rgba(26, 29, 36, 0.6);
+  background: rgba(250, 204, 21, 0.08);
   backdrop-filter: blur(8px);
 }
 
 .button-ghost:hover {
-  border-color: var(--accent);
-  color: #ffffff;
+  border-color: var(--btn-yellow);
+  background: var(--btn-yellow);
+  color: #181a1f;
   transform: translateY(-4px);
-  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5), 0 0 15px rgba(226, 232, 240, 0.2);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.45), 0 0 18px rgba(250, 204, 21, 0.35);
 }
 
 /* Nav Link Hover Underline Glow */
@@ -317,11 +319,15 @@
   left: 50%;
   width: 0%;
   height: 2px;
-  background: linear-gradient(90deg, #94a3b8, #e2e8f0);
+  background: linear-gradient(90deg, #a1a1aa, #f4f4f5);
   transition: all 0.3s cubic-bezier(0.22, 1, 0.36, 1);
   transform: translateX(-50%);
   border-radius: 2px;
-  box-shadow: 0 0 8px #e2e8f0;
+  box-shadow: 0 0 8px #d4d4d8;
+}
+
+.nav-links a.nav-cta::after {
+  display: none;
 }
 
 .nav-links a:hover::after,

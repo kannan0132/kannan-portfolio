@@ -1,13 +1,16 @@
 :root {
-  --bg: #111317;
-  --panel: #181b21;
-  --panel2: #21252d;
-  --text: #f1f3f7;
-  --muted: #949ca8;
-  --line: rgba(220, 230, 245, 0.12);
-  --accent: #e2e8f0;
-  --accent2: #94a3b8;
-  --accent-glow: rgba(226, 232, 240, 0.35);
+  --bg: #181a1f;
+  --panel: #22252b;
+  --panel2: #2b2f37;
+  --text: #f4f4f5;
+  --muted: #a1a1aa;
+  --line: rgba(212, 212, 216, 0.16);
+  --accent: #d4d4d8;
+  --accent2: #a1a1aa;
+  --accent-glow: rgba(212, 212, 216, 0.35);
+  --btn-yellow: #facc15;
+  --btn-yellow-hover: #fde047;
+  --btn-yellow-glow: rgba(250, 204, 21, 0.4);
   --mono: 'DM Mono', monospace;
   --sans: 'Manrope', sans-serif;
 }
@@ -74,13 +77,13 @@ body::before {
 }
 
 .ambient-one {
-  background: #334155;
+  background: #52525b;
   top: 80px;
   left: -200px;
 }
 
 .ambient-two {
-  background: #475569;
+  background: #71717a;
   top: 950px;
   right: -240px;
 }
@@ -106,7 +109,7 @@ body::before {
   border-bottom: 1px solid var(--line);
   position: relative;
   z-index: 100;
-  background: rgba(17, 19, 23, 0.75);
+  background: rgba(24, 26, 31, 0.78);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
 }
@@ -125,15 +128,15 @@ body::before {
 .brand-mark {
   width: 36px;
   height: 36px;
-  border: 1px solid rgba(226, 232, 240, 0.55);
+  border: 1px solid rgba(212, 212, 216, 0.55);
   border-radius: 10px;
   display: grid;
   place-items: center;
   font-size: 18px;
   letter-spacing: -0.08em;
-  color: #ffffff;
-  background: rgba(27, 30, 37, 0.8);
-  box-shadow: 0 0 15px rgba(226, 232, 240, 0.2);
+  color: #f4f4f5;
+  background: rgba(39, 42, 50, 0.85);
+  box-shadow: 0 0 15px rgba(212, 212, 216, 0.22);
 }
 
 .brand-mark span,
@@ -151,29 +154,31 @@ body::before {
 
 .nav-links a {
   font-size: 13px;
-  color: #b4bfd0;
+  color: #d4d4d8;
   text-decoration: none;
   transition: color 0.25s;
   font-weight: 500;
 }
 
 .nav-links a:hover {
-  color: var(--accent);
+  color: #ffffff;
 }
 
 .nav-links .nav-cta {
-  border: 1px solid rgba(226, 232, 240, 0.5);
-  background: rgba(226, 232, 240, 0.08);
+  border: 1px solid var(--btn-yellow);
+  background: rgba(250, 204, 21, 0.12);
   border-radius: 6px;
   padding: 10px 18px;
-  color: var(--accent);
+  color: var(--btn-yellow);
+  font-weight: 700;
   transition: all 0.3s;
 }
 
 .nav-links .nav-cta:hover {
-  background: var(--accent);
-  color: #111317;
-  box-shadow: 0 0 20px rgba(226, 232, 240, 0.45);
+  background: var(--btn-yellow);
+  border-color: var(--btn-yellow);
+  color: #181a1f;
+  box-shadow: 0 0 22px var(--btn-yellow-glow);
   transform: translateY(-2px);
 }
 
@@ -306,14 +311,15 @@ body::before {
 }
 
 .button-primary {
-  background: #e2e8f0;
-  color: #111317;
+  background: var(--btn-yellow);
+  color: #181a1f;
+  border: 1px solid var(--btn-yellow);
 }
 
 .button-ghost {
-  border: 1px solid var(--line);
-  color: #f1f3f7;
-  background: rgba(26, 29, 36, 0.6);
+  border: 1px solid var(--btn-yellow);
+  color: var(--btn-yellow);
+  background: rgba(250, 204, 21, 0.08);
 }
 
 .button span {
@@ -376,7 +382,7 @@ body::before {
   height: 100% !important;
 }
 
-/* Circular Portrait Frame Design (Grey / Platinum Edition) */
+/* Circular Portrait Frame Design (Grey / Silver Edition) */
 .portrait-frame {
   width: 360px;
   height: 360px;
@@ -386,12 +392,12 @@ body::before {
   z-index: 2;
   margin-right: 15px;
   overflow: visible;
-  border: 3px solid rgba(226, 232, 240, 0.65);
+  border: 3px solid rgba(212, 212, 216, 0.7);
   box-shadow: 
-    0 25px 70px rgba(0, 0, 0, 0.8),
-    0 0 45px rgba(226, 232, 240, 0.25),
-    inset 0 0 30px rgba(226, 232, 240, 0.15);
-  background: rgba(24, 27, 34, 0.7);
+    0 25px 70px rgba(0, 0, 0, 0.75),
+    0 0 45px rgba(212, 212, 216, 0.28),
+    inset 0 0 30px rgba(212, 212, 216, 0.16);
+  background: rgba(34, 37, 43, 0.75);
   transition: all 0.5s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
@@ -400,11 +406,11 @@ body::before {
   position: absolute;
   inset: -14px;
   border-radius: 50%;
-  border: 2px dashed rgba(226, 232, 240, 0.5);
+  border: 2px dashed rgba(212, 212, 216, 0.52);
   animation: orbitRotateA 20s linear infinite;
   pointer-events: none;
   z-index: -1;
-  box-shadow: 0 0 20px rgba(226, 232, 240, 0.15);
+  box-shadow: 0 0 20px rgba(212, 212, 216, 0.16);
 }
 
 .portrait-frame::after {
@@ -412,7 +418,7 @@ body::before {
   position: absolute;
   inset: -28px;
   border-radius: 50%;
-  border: 1px solid rgba(148, 163, 184, 0.3);
+  border: 1px solid rgba(161, 161, 170, 0.32);
   animation: orbitRotateB 30s linear infinite reverse;
   pointer-events: none;
   z-index: -2;
@@ -474,10 +480,10 @@ body::before {
   align-items: center;
   gap: 14px;
   padding: 13px 18px;
-  background: rgba(26, 29, 37, 0.9);
-  border: 1px solid rgba(226, 232, 240, 0.25);
+  background: rgba(34, 37, 43, 0.92);
+  border: 1px solid rgba(212, 212, 216, 0.28);
   border-radius: 10px;
-  box-shadow: 0 18px 45px rgba(0, 0, 0, 0.7), 0 0 20px rgba(226, 232, 240, 0.1);
+  box-shadow: 0 18px 45px rgba(0, 0, 0, 0.65), 0 0 20px rgba(212, 212, 216, 0.12);
 }
 
 .floating-card strong {
@@ -620,7 +626,7 @@ body::before {
 /* Skills Section */
 .skills-section,
 .journey-section {
-  background: linear-gradient(180deg, rgba(26, 29, 37, 0.45), rgba(17, 19, 23, 0));
+  background: linear-gradient(180deg, rgba(38, 41, 49, 0.5), rgba(24, 26, 31, 0));
 }
 
 .heading-row {
@@ -640,15 +646,15 @@ body::before {
 
 .skills-grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: 18px;
 }
 
 .skill-card {
-  background: linear-gradient(145deg, rgba(28, 32, 40, 0.9), rgba(20, 23, 29, 0.85));
+  background: linear-gradient(145deg, rgba(42, 46, 55, 0.88), rgba(29, 32, 38, 0.88));
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
-  border: 1px solid var(--line);
+  border: 1px solid rgba(212, 212, 216, 0.18);
   border-radius: 12px;
   padding: 24px 22px;
   min-height: 280px;
@@ -667,8 +673,18 @@ body::before {
 }
 
 .skill-symbol {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   font-size: 24px;
   color: var(--accent);
+}
+
+.skill-header-icon {
+  width: 28px;
+  height: 28px;
+  display: block;
+  filter: drop-shadow(0 2px 8px rgba(0, 0, 0, 0.35));
 }
 
 .skill-card h3 {
@@ -692,13 +708,29 @@ body::before {
 }
 
 .tags span {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
   font-family: var(--mono);
   font-size: 10px;
-  color: #cbd5e1;
-  background: rgba(226, 232, 240, 0.06);
-  border: 1px solid rgba(226, 232, 240, 0.14);
-  border-radius: 4px;
-  padding: 5px 9px;
+  color: #e4e4e7;
+  background: rgba(212, 212, 216, 0.07);
+  border: 1px solid rgba(212, 212, 216, 0.16);
+  border-radius: 5px;
+  padding: 6px 10px;
+}
+
+.tag-icon {
+  width: 15px;
+  height: 15px;
+  flex-shrink: 0;
+  display: block;
+  transition: transform 0.25s ease, filter 0.25s ease;
+}
+
+.tags span:hover .tag-icon {
+  transform: scale(1.16);
+  filter: drop-shadow(0 0 6px rgba(255, 255, 255, 0.25));
 }
 
 /* Project Cards */
@@ -709,7 +741,7 @@ body::before {
 }
 
 .project-card {
-  background: rgba(24, 28, 35, 0.85);
+  background: rgba(34, 37, 43, 0.88);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
   border: 1px solid var(--line);
@@ -727,7 +759,7 @@ body::before {
   min-height: 250px;
   position: relative;
   overflow: hidden;
-  background: radial-gradient(circle at 50% 40%, rgba(148, 163, 184, 0.15), transparent 65%), #15181f;
+  background: radial-gradient(circle at 50% 40%, rgba(212, 212, 216, 0.14), transparent 65%), #1c1f24;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1067,6 +1099,92 @@ body::before {
   background: rgba(226, 232, 240, 0.35);
 }
 
+/* End-to-End CI/CD Visual */
+.cicd-visual {
+  background: radial-gradient(circle at 50% 45%, rgba(212, 212, 216, 0.16), transparent 65%), #1c1f24;
+  flex-direction: column;
+  gap: 16px;
+  position: relative;
+}
+
+.cicd-header {
+  position: absolute;
+  top: 18px;
+  left: 20px;
+  right: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.cicd-badge {
+  font-family: var(--mono);
+  font-size: 8px;
+  color: #e4e4e7;
+  background: rgba(212, 212, 216, 0.1);
+  border: 1px solid rgba(212, 212, 216, 0.35);
+  padding: 4px 8px;
+  border-radius: 4px;
+  letter-spacing: 0.1em;
+}
+
+.cicd-status {
+  font-family: var(--mono);
+  font-size: 9px;
+  color: #ffffff;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.cicd-pipeline {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 6px;
+}
+
+.cicd-pipeline span {
+  font-family: var(--mono);
+  font-size: 10px;
+  font-weight: 600;
+  border: 1px solid rgba(212, 212, 216, 0.45);
+  padding: 8px 12px;
+  background: #22252b;
+  color: #f4f4f5;
+  border-radius: 5px;
+}
+
+.cicd-pipeline b {
+  color: var(--accent);
+  font-size: 12px;
+}
+
+.cicd-stack {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+
+.cicd-stack span {
+  font-family: var(--mono);
+  font-size: 8px;
+  border: 1px solid rgba(161, 161, 170, 0.35);
+  padding: 5px 8px;
+  background: rgba(24, 26, 31, 0.85);
+  color: #d4d4d8;
+  border-radius: 4px;
+  letter-spacing: 0.06em;
+}
+
+/* Azure VM Deployment Visual */
+.azure-vm-visual {
+  background: radial-gradient(circle at 50% 45%, rgba(212, 212, 216, 0.16), transparent 65%), #1c1f24;
+  flex-direction: column;
+  gap: 16px;
+  position: relative;
+}
+
 /* Journey Section */
 .journey-grid {
   display: grid;
@@ -1124,7 +1242,7 @@ body::before {
   border: 1px solid var(--line);
   border-radius: 12px;
   padding: 30px;
-  background: linear-gradient(145deg, rgba(28, 32, 40, 0.85), rgba(19, 22, 28, 0.8));
+  background: linear-gradient(145deg, rgba(42, 46, 55, 0.85), rgba(29, 32, 38, 0.85));
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
   height: max-content;
@@ -1208,13 +1326,13 @@ body::before {
 
 .contact-panel {
   padding: 60px;
-  background: radial-gradient(circle at 90% 10%, rgba(226, 232, 240, 0.12), transparent 40%), linear-gradient(135deg, #1e222a, #15181e);
-  border: 1px solid rgba(226, 232, 240, 0.3);
+  background: radial-gradient(circle at 90% 10%, rgba(212, 212, 216, 0.14), transparent 40%), linear-gradient(135deg, #272a32, #1c1f25);
+  border: 1px solid rgba(212, 212, 216, 0.32);
   border-radius: 16px;
   display: grid;
   grid-template-columns: 1.1fr 0.9fr;
   gap: 60px;
-  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.6), 0 0 35px rgba(226, 232, 240, 0.1);
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.55), 0 0 35px rgba(212, 212, 216, 0.1);
 }
 
 .contact-copy {

@@ -161,7 +161,7 @@
   });
 
   // 8. Dynamic Numerical Counter Animation for About Facts
-  function animateCounter(element, target, prefix = '', suffix = '') {
+  function animateCounter(element, target, padTwo = false, suffix = '') {
     let current = 0;
     const duration = 1800;
     const stepTime = 25;
@@ -171,12 +171,13 @@
     const timer = setInterval(() => {
       current += increment;
       if (current >= target) {
-        element.textContent = prefix + target + suffix;
+        const finalVal = padTwo && target < 10 ? `0${target}` : `${target}`;
+        element.textContent = finalVal + suffix;
         clearInterval(timer);
       } else {
         const val = Math.floor(current);
-        const formatted = val < 10 && target < 100 ? `0${val}` : `${val}`;
-        element.textContent = prefix + formatted + suffix;
+        const formatted = padTwo && val < 10 ? `0${val}` : `${val}`;
+        element.textContent = formatted + suffix;
       }
     }, stepTime);
   }
@@ -187,12 +188,11 @@
         const strong = entry.target.querySelector('strong');
         if (strong) {
           const raw = strong.getAttribute('data-count') || strong.textContent.trim();
-          if (raw === '06' || raw === '6' || raw === '04' || raw === '4') {
-            animateCounter(strong, 6, '0');
-          } else if (raw.includes('10')) {
-            animateCounter(strong, 10, '', '+');
-          } else if (raw.includes('2026')) {
-            animateCounter(strong, 2026);
+          const num = parseInt(raw.replace(/\D/g, ''), 10);
+          if (!isNaN(num)) {
+            const hasPlus = raw.includes('+');
+            const padTwo = /^0\d$/.test(raw);
+            animateCounter(strong, num, padTwo, hasPlus ? '+' : '');
           }
         }
         factObserver.unobserve(entry.target);
