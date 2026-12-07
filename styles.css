@@ -1309,16 +1309,16 @@ body::before {
 .cert-list {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  gap: 16px;
+  gap: 18px;
   margin-top: 22px;
 }
 
 .cert-list a.cert-item {
-  font-size: 12px;
+  font-size: 14px;
   color: #f1f3f7;
   border-left: 2px solid var(--accent);
-  padding: 8px 12px;
-  line-height: 1.6;
+  padding: 12px 16px;
+  line-height: 1.55;
   text-decoration: none;
   background: rgba(28, 32, 40, 0.4);
   border-radius: 0 6px 6px 0;
@@ -1326,9 +1326,9 @@ body::before {
 
 .cert-list small {
   display: block;
-  font-size: 10px;
+  font-size: 11px;
   color: var(--muted);
-  margin-top: 4px;
+  margin-top: 5px;
 }
 
 /* Contact Section */
