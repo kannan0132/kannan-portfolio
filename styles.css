@@ -1190,6 +1190,14 @@ body::before {
   letter-spacing: 0.06em;
 }
 
+/* HelpHive Flutter App Visual */
+.helphive-visual {
+  background: radial-gradient(circle at 50% 45%, rgba(212, 212, 216, 0.16), transparent 65%), #1c1f24;
+  flex-direction: column;
+  gap: 16px;
+  position: relative;
+}
+
 /* Azure VM Deployment Visual */
 .azure-vm-visual {
   background: radial-gradient(circle at 50% 45%, rgba(212, 212, 216, 0.16), transparent 65%), #1c1f24;
